@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Stock Chart Hover Viewer",
+  "version": "1.2",
+  "description": "Opens a TradingView chart in a new tab when hovering over stock symbols on Chartink and Screener.",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.chartink.com/*",
+        "*://*.screener.in/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
