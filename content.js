@@ -42,7 +42,7 @@ const handleMouseOver = (event) => {
         action: "openChart",
         symbol: stockSymbol
       });
-    }, 1000); // 1 second delay
+    }, 750); // 1 second delay
   }
 };
 
